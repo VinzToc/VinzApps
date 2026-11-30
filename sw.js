@@ -1,5 +1,5 @@
 importScripts('version.js');
-// Préfixe propre à VinZ Apps : ne touche jamais aux caches de Mes Apps EPS (même domaine vinztoc.github.io).
+// Préfixe propre à VinZ Apps : ne touche jamais aux caches de MesAppsEPS Prof (même domaine vinztoc.github.io).
 const P='vinz-apps-v',V=P+APP_VERSION,F=['./','index.html','version.js','config.js','apps.json','manifest.webmanifest','icons/icon-192.png','icons/icon-512.png','icons/vinzneuron.png','icons/mesappseps.png'];
 const T=2500; // réseau muet au-delà de 2,5 s → copie hors ligne
 const net=r=>new Promise((ok,ko)=>{const t=setTimeout(()=>ko(new Error('timeout')),T);fetch(r,{cache:'no-cache'}).then(x=>{clearTimeout(t);ok(x)},e=>{clearTimeout(t);ko(e)})});

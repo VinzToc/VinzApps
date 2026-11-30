@@ -52,9 +52,9 @@ input::placeholder{color:rgba(255,246,236,.4)}input:focus,.btn:focus-visible,.ti
  <div class="card"><h2>🧩 Applications</h2>
   <div class="row"><input id="q" type="search" placeholder="🔍 Rechercher une application…" aria-label="Rechercher une application"></div>
   <div class="grid" id="apps"><p class="note">Chargement…</p></div>
-  <p class="note">🔒 Chaque application garde ses données <b>dans le navigateur de cet appareil</b> : rien n'est envoyé ni publié. Ces applications sont <b>sans lien avec l'enseignement</b> et n'utilisent pas la liste des élèves de Mes Apps EPS.</p>
+  <p class="note">🔒 Chaque application garde ses données <b>dans le navigateur de cet appareil</b> : rien n'est envoyé ni publié. Ces applications sont <b>sans lien avec l'enseignement</b> et n'utilisent pas la liste des élèves de MesAppsEPS Prof.</p>
  </div>
- <div class="card eps"><img src="icons/mesappseps.png" alt="" width="56" height="56" onerror="this.remove()"><div><h2 style="margin:0 0 4px">🏫 Mes Apps EPS</h2><p>La boîte à outils numérique du prof d'EPS.</p></div><a class="btn b" id="eps" rel="noopener">↗ Ouvrir</a></div>
+ <div class="card eps"><img src="icons/mesappseps.png" alt="" width="56" height="56" onerror="this.remove()"><div><h2 style="margin:0 0 4px">🏫 MesAppsEPS Prof</h2><p>La boîte à outils numérique du prof d'EPS.</p></div><a class="btn b" id="eps" rel="noopener">↗ Ouvrir</a></div>
 </main>
 <footer class="foot">
 <div><a href="http://vinzneuron.free.fr/" target="_blank" rel="noopener noreferrer" aria-label="Site VinZ Neuron" title="VinZ Neuron"><img class="own" src="icons/vinzneuron.png" alt="Logo VinZ Neuron" width="96" height="96"></a></div>
@@ -70,7 +70,7 @@ const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 $('#ver').textContent=APP_VERSION;
 $('#eps').href=MES_APPS_EPS;$('#conf').href=MES_APPS_EPS+'confidentialite.html#s11';$('#ct').href=MES_APPS_EPS+'contact.html';
-// Même rendu de tuile que la zone « VinZ Apps » de Mes Apps EPS (champs id, nom, desc, url, icon, emoji, couleur ; categorie facultatif).
+// Même rendu de tuile que la zone « VinZ Apps » de MesAppsEPS Prof (champs id, nom, desc, url, icon, emoji, couleur ; categorie facultatif).
 const tc=a=>/^#[0-9a-f]{3,8}\s*,\s*#[0-9a-f]{3,8}$/i.test(a.couleur||'')?` style="--t1:${a.couleur.split(',')[0].trim()};--t2:${a.couleur.split(',')[1].trim()}"`:'';
 const safe=u=>/^https?:\/\//i.test(u||'')?u:'';
 function tile(a){const ic=a.icon?new URL(a.icon,location.href).href:'',u=safe(a.url&&new URL(a.url,location.href).href);
