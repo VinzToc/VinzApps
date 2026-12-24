@@ -13,6 +13,10 @@ Déploiement : Settings → Pages → Branch `main` / root.
 ## Applications
 - **Budget familial** : https://vinztoc.github.io/Budget-_familial_moderne/ (dépôt `Budget-_familial_moderne`)
   Import du relevé CSV de la banque, charges fixes à pointer, disponible en temps réel, budget prévisionnel par catégorie, sauvegarde et import xlsx. Les données restent dans le navigateur de l'appareil : rien n'est envoyé ni publié.
+- **Courses de Noël** : https://vinztoc.github.io/CoursesNoel/ (dépôt `CoursesNoel`)
+  Liste des courses de Noël : total et prix par personne en temps réel, budget facultatif, sauvegarde .json et export Excel. Données dans le navigateur, synchronisation Google Sheets facultative.
+- **Mes recharges VE** : https://stormvinz.github.io/MyRechargeVE/ (dépôt `StormVinz/MyRechargeVE`)
+  Suivi des recharges du véhicule électrique et de leur coût par mois : historique, bilan, réglages des tarifs. Synchronisation avec un classeur Google Sheets via Apps Script.
 
 ## Ajouter une application
 Ajouter une fiche dans `apps.json` : `id, nom, desc, url, icon, emoji, couleur` (et `categorie`, facultatif, pour regrouper les tuiles sur la page d'accueil). `url` et `icon` peuvent être des adresses complètes (`https://…`) ; une `icon` relative se lit dans ce dépôt (dossier `icons/`). Penser à la virgule entre deux fiches : un `apps.json` mal formé vide la page d'accueil et la zone VinZ Apps de MesAppsEPS Prof.

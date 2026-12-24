@@ -1,4 +1,6 @@
 [
 {"id":"budget","nom":"Budget familial","desc":"Créer et gérer son budget familial à partir d'export CSV de relevés bancaires","url":"https://vinztoc.github.io/Budget-_familial_moderne/","icon":"https://vinztoc.github.io/Budget-_familial_moderne/icons/icon-192-BudgetFamille.png","emoji":"💶","couleur":"#4a63b0,#3a9a9c"},
+{"id":"coursesnoel","nom":"Courses de Noël","desc":"Liste des courses de Noël avec total et part par personne en temps réel, budget et export Excel","url":"https://vinztoc.github.io/CoursesNoel/","icon":"https://vinztoc.github.io/CoursesNoel/icons/icon-192.png","emoji":"🎄","couleur":"#d42a2a,#0c6b3f"},
+{"id":"myrechargeve","nom":"Mes recharges VE","desc":"Suivre les recharges et le coût mensuel de son véhicule électrique, avec historique et bilan","url":"https://stormvinz.github.io/MyRechargeVE/","icon":"https://stormvinz.github.io/MyRechargeVE/icons/logo-192.png","emoji":"🔌","couleur":"#2fc46a,#0d2461"},
 {"id":"exemple","nom":"Prochaine app","desc":"Bientôt disponible !","url":"","icon":"icons/icon-192.png","emoji":"➕","couleur":"#b030ff,#6a0fd0"}
 ]
