@@ -1,0 +1,86 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Politique de confidentialité – VinZ Apps</title><meta name="theme-color" content="#1a0f05">
+<link rel="icon" href="icons/icon-192.png">
+<style>
+:root{--bg:#140c06;--tx:#fff6ec;--mut:rgba(255,246,236,.64);--glass:rgba(255,255,255,.07);--bd:rgba(255,255,255,.15);--c1:#ff8a1f;--c2:#ffcc33;--c3:#ffe08a;--g1:rgba(255,138,31,.24);--g2:rgba(255,204,51,.16);--ko:#ff8f8f}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}[hidden]{display:none!important}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--tx);min-height:100vh;background:var(--bg);padding-bottom:24px;line-height:1.45}
+body::before{content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 8% 4%,var(--g1),transparent 55%),radial-gradient(ellipse at 94% 96%,var(--g2),transparent 55%)}
+header{display:flex;align-items:center;gap:14px;padding:20px 16px 12px;max-width:1000px;margin:auto}
+header img{width:84px;height:84px;flex:none;border-radius:22px;box-shadow:0 0 26px rgba(255,138,31,.5)}
+h1{margin:0;font-size:1.75rem;font-weight:900;letter-spacing:.07em;text-transform:uppercase;line-height:1.1;background:linear-gradient(90deg,var(--c1),var(--c3));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+header p{margin:4px 0 0;font-size:.72rem;font-weight:600;color:var(--mut);letter-spacing:.1em;text-transform:uppercase}
+header .sp{flex:1}
+main{max-width:1000px;margin:auto;padding:0 12px}
+.card{position:relative;background:var(--glass);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--bd);border-radius:20px;padding:18px;margin-bottom:16px;box-shadow:0 10px 30px #0006,inset 0 1px 0 #ffffff18}
+h2{margin:0 0 12px;font-size:.82rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--c1)}
+.btn{border:0;border-radius:13px;padding:11px 18px;font:inherit;font-weight:800;font-size:.9rem;letter-spacing:.03em;color:#fff;cursor:pointer;background:linear-gradient(135deg,#ffa21f,#ff5e00);box-shadow:0 6px 18px #ff5e0050,inset 0 1px 0 #ffffff55;text-shadow:0 1px 2px #0003;transition:transform .12s,filter .15s;display:inline-block;text-decoration:none}
+.btn:hover{filter:brightness(1.1)}.btn:active{transform:scale(.97)}
+.btn.b{background:linear-gradient(135deg,#2f9bff,#0a4fd0);box-shadow:0 6px 18px #0a4fd055,inset 0 1px 0 #ffffff55}
+.btn.r{background:rgba(255,255,255,.1);border:1.5px solid var(--bd);box-shadow:none;text-shadow:none}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+input{padding:10px 12px;border-radius:12px;border:1.5px solid var(--bd);font:inherit;font-size:.95rem;background:rgba(0,0,0,.32);color:var(--tx);flex:1;min-width:180px}
+input::placeholder{color:rgba(255,246,236,.4)}input:focus,.btn:focus-visible,.tile:focus-visible{outline:2px solid var(--c1);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px;margin-top:14px}
+.tile{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;padding:20px 12px 16px;border-radius:18px;color:var(--tx);text-decoration:none;background:linear-gradient(160deg,rgba(255,255,255,.13),rgba(255,255,255,.04));border:1px solid var(--bd);box-shadow:0 6px 18px #0005;transition:.18s}
+.tile::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,var(--t1,var(--c1)),var(--t2,var(--c2)))}
+.tile:hover{transform:translateY(-4px);border-color:var(--t1,var(--c1));box-shadow:0 10px 26px #0007,0 0 18px var(--g1)}
+.tile:active{transform:scale(.96)}
+.tile .ic{font-size:3.4rem;line-height:1;filter:drop-shadow(0 3px 5px #0006)}.tile .ic img{display:block;width:76px;height:76px;object-fit:contain;border-radius:16px}
+.tile b{font-size:1rem;line-height:1.2;font-weight:800}.tile small{font-size:.8rem;line-height:1.35;color:var(--mut);font-weight:500}
+.tile.off{filter:grayscale(.6);opacity:.5;pointer-events:none}
+.fg{grid-column:1/-1;margin:8px 0 -4px;font-size:.78rem;text-transform:uppercase;letter-spacing:.1em;font-weight:800;color:var(--mut)}
+.note{font-size:.8rem;color:var(--mut);line-height:1.5;margin:12px 0 0}.note b{color:var(--tx)}.note a{color:var(--c1);font-weight:700}
+.err{font-weight:700;color:var(--ko)}
+.eps{display:flex;gap:14px;align-items:center}.eps img{width:56px;height:56px;border-radius:14px;flex:none;box-shadow:0 4px 12px #0006}
+.eps div{flex:1}.eps p{margin:0;font-size:.85rem;color:var(--mut)}
+.foot{max-width:976px;margin:10px auto 0;padding:16px;text-align:center;background:var(--glass);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--bd);border-radius:20px;font-size:.86rem;color:var(--mut)}
+.foot a{color:var(--c1);font-weight:700}.foot>div{margin:6px 0}
+.foot .ic{display:inline-flex;width:44px;height:44px;margin:4px;align-items:center;justify-content:center;border-radius:14px;color:#fff;background:linear-gradient(#ffa21f,#ff5e00);box-shadow:0 4px 12px #ff5e0055,inset 0 1px 0 #ffffff66}
+.foot .ic:nth-child(2){background:linear-gradient(#2f9bff,#0a4fd0)}.foot .ic:nth-child(3){background:linear-gradient(#c040ff,#6a0fd0)}.foot .ic:nth-child(4){background:linear-gradient(#ff4d4d,#c00000)}
+.foot a.ic{color:#fff}
+.foot svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.foot .own{display:block;margin:0 auto 6px;width:92px;height:92px;border-radius:22px;box-shadow:0 6px 18px #0006}
+.foot p{margin:6px 0 0}.ver{text-align:center;font-weight:700;font-size:.76rem;color:var(--mut);margin:12px 0 0;letter-spacing:.04em}
+@media(max-width:520px){h1{font-size:1.4rem}header img{width:66px;height:66px}.eps{flex-wrap:wrap}}
+</style>
+<style>.doc h2{margin-top:4px}.doc p,.doc li{font-size:.95rem}.doc a{color:var(--c1);font-weight:700;overflow-wrap:anywhere}.doc{max-width:760px}header h1{font-size:1.15rem;letter-spacing:.02em}header img{width:56px;height:56px}header .sp{min-width:0}header .btn{white-space:nowrap;padding:8px 12px}</style></head><body>
+<header><img src="icons/icon-192.png" alt="Logo VinZ Apps" width="84" height="84"><div class="sp"><h1>Confidentialité</h1><p>VinZ Apps</p></div><a class="btn r" href="./">← Portail</a></header>
+<main class="doc">
+<div class="card"><h2>En bref</h2>
+<p>VinZ Apps regroupe des applications personnelles, sans lien avec l’enseignement. Elles fonctionnent sans compte, sans publicité, sans cookie de suivi et sans mesure d’audience. L’éditeur ne reçoit pas les données que vous y saisissez.</p>
+<p><b>Éditeur :</b> VinZ’Neuron. <b>Contact :</b> <a href="mailto:vinzneuron@gmail.com">vinzneuron@gmail.com</a>.</p>
+<p>Dernière mise à jour : 26 décembre 2026.</p></div>
+
+<div class="card"><h2>Où sont vos données</h2>
+<p>Vos saisies et réglages sont enregistrés dans le navigateur de votre appareil. Ils y restent jusqu’à ce que vous les supprimiez, effaciez les données du navigateur ou désinstalliez l’application.</p>
+<p>Les fichiers que vous exportez (JSON, Excel) sont créés sur votre appareil. Vous décidez de leur conservation et de leur partage.</p></div>
+
+<div class="card"><h2>Ce qui sort de votre appareil</h2>
+<ul>
+<li><b>Hébergement.</b> Les pages sont hébergées par GitHub Pages (GitHub, groupe Microsoft, États-Unis). Comme tout hébergeur, GitHub reçoit des données techniques, dont votre adresse IP. Voir la <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">déclaration de confidentialité de GitHub</a>.</li>
+<li><b>Google Sheets, seulement si vous le reliez.</b> Les données de l’application sont envoyées à votre script Google Apps Script et écrites dans votre classeur. Google les traite selon ses <a href="https://policies.google.com/privacy?hl=fr" rel="noopener">règles de confidentialité</a>. L’éditeur n’a pas accès à votre classeur, sauf si vous le partagez avec lui.</li>
+<li><b>Liens externes.</b> Les liens vers d’autres sites (site VinZ’Neuron, réseaux sociaux, MesAppsEPS Prof) suivent les règles de ces sites.</li>
+</ul></div>
+
+<div class="card" id="budget"><h2>Budget familial</h2>
+<p>Les relevés bancaires importés et le budget sont lus et conservés sur votre appareil. L’application ne les envoie à aucun serveur. Ces données sont sensibles : protégez votre appareil et vos sauvegardes.</p></div>
+
+<div class="card" id="coursesnoel"><h2>Courses de Noël</h2>
+<p>La liste, les prix et le nombre de personnes restent sur votre appareil. Si vous reliez un classeur Google Sheets, ils y sont aussi envoyés. La clé et l’adresse du script sont enregistrées dans le navigateur : ne les publiez pas.</p></div>
+
+<div class="card" id="myrechargeve"><h2>MyRechargeVE</h2>
+<ul>
+<li>Données saisies : dates et heures de recharge, lieu, opérateur, énergie, tarifs, montants, offre d’électricité.</li>
+<li>Si vous reliez un classeur Google Sheets, les recharges y sont envoyées.</li>
+<li>Pour vérifier les tarifs réglementés d’EDF, l’application interroge les données publiques de la CRE sur data.gouv.fr. Aucune de vos saisies n’est transmise, mais ce service reçoit votre adresse IP.</li>
+<li>La sauvegarde JSON contient vos recharges, vos réglages, l’adresse du script et le <b>code secret</b> en clair. Ne la partagez pas.</li>
+<li>Le code secret est aussi enregistré dans le navigateur de l’appareil.</li>
+</ul></div>
+
+<div class="card"><h2>Vos droits</h2>
+<p>Vous pouvez consulter, corriger, exporter ou supprimer vos données directement dans les applications, dans le navigateur et dans votre classeur. Le règlement général sur la protection des données (RGPD) vous donne des droits d’accès, de rectification, d’effacement et d’opposition. Pour toute question, ou si vous écrivez à l’éditeur et souhaitez que votre message soit supprimé, utilisez l’adresse de contact ci-dessus. Vous pouvez aussi saisir la <a href="https://www.cnil.fr" rel="noopener">CNIL</a>.</p>
+<p>Un message envoyé par e-mail sert uniquement à vous répondre.</p></div>
+</main>
+</body></html>

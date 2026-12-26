@@ -60,7 +60,7 @@ input::placeholder{color:rgba(255,246,236,.4)}input:focus,.btn:focus-visible,.ti
 <div><a href="https://vinztoc.github.io/vinzneuron/" target="_blank" rel="noopener noreferrer" aria-label="Site VinZ Neuron" title="VinZ Neuron"><img class="own" src="icons/vinzneuron.png" alt="Logo VinZ Neuron" width="96" height="96"></a></div>
 <div><a id="conf">Politique de confidentialité</a></div>
 <div><a class="ic" id="ct" aria-label="Contact" title="Contact"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></a><a class="ic" href="https://vinztoc.github.io/vinzneuron/" target="_blank" rel="noopener noreferrer" aria-label="Site web" title="Site web"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3.2 3 3.2 15 0 18M12 3c-3.2 3-3.2 15 0 18"/></svg></a><a class="ic" href="https://www.instagram.com/vinzneuron/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a><a class="ic" href="https://www.youtube.com/@vinz_neuron" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="5" width="20" height="14" rx="4.5"/><path d="M10 9.2v5.6l5-2.8z" fill="currentColor"/></svg></a></div>
-<p>VinZ Apps · Vincent TOCQUIN – « VinZ Neuron »</p>
+<p>VinZ Apps · « VinZ Neuron »</p>
 </footer>
 <p class="ver">Version <span id="ver"></span></p>
 <script src="version.js"></script>
@@ -69,7 +69,7 @@ input::placeholder{color:rgba(255,246,236,.4)}input:focus,.btn:focus-visible,.ti
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 $('#ver').textContent=APP_VERSION;
-$('#eps').href=MES_APPS_EPS;$('#conf').href=MES_APPS_EPS+'confidentialite.html#s11';$('#ct').href=MES_APPS_EPS+'contact.html';
+$('#eps').href=MES_APPS_EPS;$('#conf').href='confidentialite.html';$('#ct').href=MES_APPS_EPS+'contact.html';
 // Même rendu de tuile que la zone « VinZ Apps » de MesAppsEPS Prof (champs id, nom, desc, url, icon, emoji, couleur ; categorie facultatif).
 const tc=a=>/^#[0-9a-f]{3,8}\s*,\s*#[0-9a-f]{3,8}$/i.test(a.couleur||'')?` style="--t1:${a.couleur.split(',')[0].trim()};--t2:${a.couleur.split(',')[1].trim()}"`:'';
 const safe=u=>/^https?:\/\//i.test(u||'')?u:'';
