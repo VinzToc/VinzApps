@@ -34,8 +34,6 @@ input::placeholder{color:rgba(255,246,236,.4)}input:focus,.btn:focus-visible,.ti
 .fg{grid-column:1/-1;margin:8px 0 -4px;font-size:.78rem;text-transform:uppercase;letter-spacing:.1em;font-weight:800;color:var(--mut)}
 .note{font-size:.8rem;color:var(--mut);line-height:1.5;margin:12px 0 0}.note b{color:var(--tx)}.note a{color:var(--c1);font-weight:700}
 .err{font-weight:700;color:var(--ko)}
-.eps{display:flex;gap:14px;align-items:center}.eps img{width:56px;height:56px;border-radius:14px;flex:none;box-shadow:0 4px 12px #0006}
-.eps div{flex:1}.eps p{margin:0;font-size:.85rem;color:var(--mut)}
 .foot{max-width:976px;margin:10px auto 0;padding:16px;text-align:center;background:var(--glass);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--bd);border-radius:20px;font-size:.86rem;color:var(--mut)}
 .foot a{color:var(--c1);font-weight:700}.foot>div{margin:6px 0}
 .foot .ic{display:inline-flex;width:44px;height:44px;margin:4px;align-items:center;justify-content:center;border-radius:14px;color:#fff;background:linear-gradient(#ffa21f,#ff5e00);box-shadow:0 4px 12px #ff5e0055,inset 0 1px 0 #ffffff66}
@@ -44,7 +42,7 @@ input::placeholder{color:rgba(255,246,236,.4)}input:focus,.btn:focus-visible,.ti
 .foot svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .foot .own{display:block;margin:0 auto 6px;width:92px;height:92px;border-radius:22px;box-shadow:0 6px 18px #0006}
 .foot p{margin:6px 0 0}.ver{text-align:center;font-weight:700;font-size:.76rem;color:var(--mut);margin:12px 0 0;letter-spacing:.04em}
-@media(max-width:520px){h1{font-size:1.4rem}header img{width:66px;height:66px}.eps{flex-wrap:wrap}}
+@media(max-width:520px){h1{font-size:1.4rem}header img{width:66px;height:66px}}
 </style></head><body>
 <header><img src="icons/icon-192.png" alt="Logo VinZ Apps" width="84" height="84"><div class="sp"><h1>VinZ Apps</h1><p>Mes applications personnelles</p></div>
  <button class="btn r" id="inst" hidden>⬇ Installer</button></header>
@@ -52,24 +50,22 @@ input::placeholder{color:rgba(255,246,236,.4)}input:focus,.btn:focus-visible,.ti
  <div class="card"><h2>🧩 Applications</h2>
   <div class="row"><input id="q" type="search" placeholder="🔍 Rechercher une application…" aria-label="Rechercher une application"></div>
   <div class="grid" id="apps"><p class="note">Chargement…</p></div>
-  <p class="note">🔒 Chaque application garde ses données <b>dans le navigateur de cet appareil</b> : rien n'est envoyé ni publié, sauf si vous reliez vous-même un classeur Google Sheets (facultatif, selon l'application). Ces applications sont <b>sans lien avec l'enseignement</b> et n'utilisent pas la liste des élèves de MesAppsEPS Prof.</p>
+  <p class="note">🔒 Chaque application garde ses données <b>dans le navigateur de cet appareil</b> : rien n'est envoyé ni publié, sauf si vous reliez vous-même un classeur Google Sheets (facultatif, selon l'application). Ces applications sont <b>sans lien avec l'enseignement</b>.</p>
  </div>
- <div class="card eps"><img src="icons/mesappseps.png" alt="" width="56" height="56" onerror="this.remove()"><div><h2 style="margin:0 0 4px">🏫 MesAppsEPS Prof</h2><p>La boîte à outils numérique du prof d'EPS.</p></div><a class="btn b" id="eps" rel="noopener">↗ Ouvrir</a></div>
 </main>
 <footer class="foot">
 <div><a href="https://vinztoc.github.io/vinzneuron/" target="_blank" rel="noopener noreferrer" aria-label="Site VinZ Neuron" title="VinZ Neuron"><img class="own" src="icons/vinzneuron.png" alt="Logo VinZ Neuron" width="96" height="96"></a></div>
 <div><a id="conf">Politique de confidentialité</a></div>
-<div><a class="ic" id="ct" aria-label="Contact" title="Contact"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></a><a class="ic" href="https://vinztoc.github.io/vinzneuron/" target="_blank" rel="noopener noreferrer" aria-label="Site web" title="Site web"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3.2 3 3.2 15 0 18M12 3c-3.2 3-3.2 15 0 18"/></svg></a><a class="ic" href="https://www.instagram.com/vinzneuron/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a><a class="ic" href="https://www.youtube.com/@vinz_neuron" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="5" width="20" height="14" rx="4.5"/><path d="M10 9.2v5.6l5-2.8z" fill="currentColor"/></svg></a></div>
+<div><a class="ic" href="mailto:vinzneuron@gmail.com" aria-label="Contact" title="Contact"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></a><a class="ic" href="https://vinztoc.github.io/vinzneuron/" target="_blank" rel="noopener noreferrer" aria-label="Site web" title="Site web"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3.2 3 3.2 15 0 18M12 3c-3.2 3-3.2 15 0 18"/></svg></a><a class="ic" href="https://www.instagram.com/vinzneuron/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a><a class="ic" href="https://www.youtube.com/@vinz_neuron" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="5" width="20" height="14" rx="4.5"/><path d="M10 9.2v5.6l5-2.8z" fill="currentColor"/></svg></a></div>
 <p>VinZ Apps · « VinZ Neuron »</p>
 </footer>
 <p class="ver">Version <span id="ver"></span></p>
 <script src="version.js"></script>
-<script src="config.js"></script>
 <script>
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 $('#ver').textContent=APP_VERSION;
-$('#eps').href=MES_APPS_EPS;$('#conf').href='confidentialite.html';$('#ct').href=MES_APPS_EPS+'contact.html';
+$('#conf').href='confidentialite.html';
 // Même rendu de tuile que la zone « VinZ Apps » de MesAppsEPS Prof (champs id, nom, desc, url, icon, emoji, couleur ; categorie facultatif).
 const tc=a=>/^#[0-9a-f]{3,8}\s*,\s*#[0-9a-f]{3,8}$/i.test(a.couleur||'')?` style="--t1:${a.couleur.split(',')[0].trim()};--t2:${a.couleur.split(',')[1].trim()}"`:'';
 const safe=u=>/^https?:\/\//i.test(u||'')?u:'';

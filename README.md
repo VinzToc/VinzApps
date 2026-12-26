@@ -2,7 +2,7 @@
 Portail des applications personnelles de VinZ, hors enseignement.
 URL : https://vinztoc.github.io/VinzApps/
 
-- **Page d'accueil** (`index.html`) : tuiles des applications lues dans `apps.json`, recherche, lien retour vers MesAppsEPS Prof, installable (PWA) et utilisable hors connexion (`sw.js`).
+- **Page d'accueil** (`index.html`) : tuiles des applications lues dans `apps.json`, recherche, installable (PWA) et utilisable hors connexion (`sw.js`).
 - **MesAppsEPS Prof** lit le même `apps.json` pour sa zone « VinZ Apps » ; son bouton « ↗ Ouvrir VinZ Apps » mène à cette page.
 - Aucune donnée d'élève : ces applications n'utilisent pas la liste de MesAppsEPS Prof (donc pas de `eps-core.js`).
 
@@ -28,6 +28,5 @@ Ajouter une fiche dans `apps.json` : `id, nom, desc, url, icon, emoji, couleur` 
 | `confidentialite.html` | politique de confidentialité propre à VinZ Apps |
 | `apps.json` | catalogue (partagé avec MesAppsEPS Prof) |
 | `version.js` | numéro de version (seul endroit à modifier) |
-| `config.js` | adresse de MesAppsEPS Prof |
 | `sw.js`, `manifest.webmanifest` | installation et hors ligne (caches préfixés `vinz-apps-`, distincts de ceux de MesAppsEPS Prof) |
 | `icons/` | icônes du portail |
