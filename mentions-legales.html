@@ -1,0 +1,85 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mentions légales – VinZ Apps</title><meta name="theme-color" content="#1a0f05">
+<link rel="icon" href="icons/icon-192.png">
+<style>
+:root{--bg:#140c06;--tx:#fff6ec;--mut:rgba(255,246,236,.64);--glass:rgba(255,255,255,.07);--bd:rgba(255,255,255,.15);--c1:#ff8a1f;--c2:#ffcc33;--c3:#ffe08a;--g1:rgba(255,138,31,.24);--g2:rgba(255,204,51,.16);--ko:#ff8f8f}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}[hidden]{display:none!important}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--tx);min-height:100vh;background:var(--bg);padding-bottom:24px;line-height:1.45}
+body::before{content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 8% 4%,var(--g1),transparent 55%),radial-gradient(ellipse at 94% 96%,var(--g2),transparent 55%)}
+header{display:flex;align-items:center;gap:14px;padding:20px 16px 12px;max-width:1000px;margin:auto}
+header img{width:84px;height:84px;flex:none;border-radius:22px;box-shadow:0 0 26px rgba(255,138,31,.5)}
+h1{margin:0;font-size:1.75rem;font-weight:900;letter-spacing:.07em;text-transform:uppercase;line-height:1.1;background:linear-gradient(90deg,var(--c1),var(--c3));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+header p{margin:4px 0 0;font-size:.72rem;font-weight:600;color:var(--mut);letter-spacing:.1em;text-transform:uppercase}
+header .sp{flex:1}
+main{max-width:1000px;margin:auto;padding:0 12px}
+.card{position:relative;background:var(--glass);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--bd);border-radius:20px;padding:18px;margin-bottom:16px;box-shadow:0 10px 30px #0006,inset 0 1px 0 #ffffff18}
+h2{margin:0 0 12px;font-size:.82rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--c1)}
+.btn{border:0;border-radius:13px;padding:11px 18px;font:inherit;font-weight:800;font-size:.9rem;letter-spacing:.03em;color:#fff;cursor:pointer;background:linear-gradient(135deg,#ffa21f,#ff5e00);box-shadow:0 6px 18px #ff5e0050,inset 0 1px 0 #ffffff55;text-shadow:0 1px 2px #0003;transition:transform .12s,filter .15s;display:inline-block;text-decoration:none}
+.btn:hover{filter:brightness(1.1)}.btn:active{transform:scale(.97)}
+.btn.b{background:linear-gradient(135deg,#2f9bff,#0a4fd0);box-shadow:0 6px 18px #0a4fd055,inset 0 1px 0 #ffffff55}
+.btn.r{background:rgba(255,255,255,.1);border:1.5px solid var(--bd);box-shadow:none;text-shadow:none}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+input{padding:10px 12px;border-radius:12px;border:1.5px solid var(--bd);font:inherit;font-size:.95rem;background:rgba(0,0,0,.32);color:var(--tx);flex:1;min-width:180px}
+input::placeholder{color:rgba(255,246,236,.4)}input:focus,.btn:focus-visible,.tile:focus-visible{outline:2px solid var(--c1);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px;margin-top:14px}
+.tile{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;padding:20px 12px 16px;border-radius:18px;color:var(--tx);text-decoration:none;background:linear-gradient(160deg,rgba(255,255,255,.13),rgba(255,255,255,.04));border:1px solid var(--bd);box-shadow:0 6px 18px #0005;transition:.18s}
+.tile::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,var(--t1,var(--c1)),var(--t2,var(--c2)))}
+.tile:hover{transform:translateY(-4px);border-color:var(--t1,var(--c1));box-shadow:0 10px 26px #0007,0 0 18px var(--g1)}
+.tile:active{transform:scale(.96)}
+.tile .ic{font-size:3.4rem;line-height:1;filter:drop-shadow(0 3px 5px #0006)}.tile .ic img{display:block;width:76px;height:76px;object-fit:contain;border-radius:16px}
+.tile b{font-size:1rem;line-height:1.2;font-weight:800}.tile small{font-size:.8rem;line-height:1.35;color:var(--mut);font-weight:500}
+.tile.off{filter:grayscale(.6);opacity:.5;pointer-events:none}
+.fg{grid-column:1/-1;margin:8px 0 -4px;font-size:.78rem;text-transform:uppercase;letter-spacing:.1em;font-weight:800;color:var(--mut)}
+.note{font-size:.8rem;color:var(--mut);line-height:1.5;margin:12px 0 0}.note b{color:var(--tx)}.note a{color:var(--c1);font-weight:700}
+.err{font-weight:700;color:var(--ko)}
+.eps{display:flex;gap:14px;align-items:center}.eps img{width:56px;height:56px;border-radius:14px;flex:none;box-shadow:0 4px 12px #0006}
+.eps div{flex:1}.eps p{margin:0;font-size:.85rem;color:var(--mut)}
+.foot{max-width:976px;margin:10px auto 0;padding:16px;text-align:center;background:var(--glass);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--bd);border-radius:20px;font-size:.86rem;color:var(--mut)}
+.foot a{color:var(--c1);font-weight:700}.foot>div{margin:6px 0}
+.foot .ic{display:inline-flex;width:44px;height:44px;margin:4px;align-items:center;justify-content:center;border-radius:14px;color:#fff;background:linear-gradient(#ffa21f,#ff5e00);box-shadow:0 4px 12px #ff5e0055,inset 0 1px 0 #ffffff66}
+.foot .ic:nth-child(2){background:linear-gradient(#2f9bff,#0a4fd0)}.foot .ic:nth-child(3){background:linear-gradient(#c040ff,#6a0fd0)}.foot .ic:nth-child(4){background:linear-gradient(#ff4d4d,#c00000)}
+.foot a.ic{color:#fff}
+.foot svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.foot .own{display:block;margin:0 auto 6px;width:92px;height:92px;border-radius:22px;box-shadow:0 6px 18px #0006}
+.foot p{margin:6px 0 0}.ver{text-align:center;font-weight:700;font-size:.76rem;color:var(--mut);margin:12px 0 0;letter-spacing:.04em}
+@media(max-width:520px){h1{font-size:1.4rem}header img{width:66px;height:66px}.eps{flex-wrap:wrap}}
+</style>
+<style>.doc h2{margin-top:4px}.doc p,.doc li{font-size:.95rem}.doc a{color:var(--c1);font-weight:700;overflow-wrap:anywhere}.doc{max-width:760px}header h1{font-size:1.15rem;letter-spacing:.02em}header img{width:56px;height:56px}header .sp{min-width:0}header .btn{white-space:nowrap;padding:8px 12px}</style></head><body>
+<header><img src="icons/icon-192.png" alt="Logo VinZ Apps" width="84" height="84"><div class="sp"><h1>Mentions légales</h1><p>VinZ Apps</p></div><a class="btn r" href="./">← Portail</a></header>
+<main class="doc">
+<div class="card"><h2>Éditeur</h2>
+<p>Le portail VinZ Apps et les applications Budget familial, Courses de Noël et MyRechargeVE sont édités par <b>VinZ Neuron</b>, un particulier, à titre non professionnel. Ils sont gratuits, sans publicité et sans vente.</p>
+<p><b>Contact :</b> <a href="mailto:vinzneuron@gmail.com">vinzneuron@gmail.com</a>. Écrivez à cette adresse pour toute question, erreur ou demande de retrait d’un contenu.</p>
+<p>Dernière mise à jour : 27 décembre 2026.</p></div>
+
+<div class="card"><h2>Hébergeurs</h2>
+<p><b>Portail VinZ Apps, Budget familial et Courses de Noël</b><br>GitHub, Inc. (service GitHub Pages)<br>88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis<br>Téléphone : +1 877 448 4820<br><a href="https://support.github.com" rel="noopener">support.github.com</a></p>
+<p><b>MyRechargeVE</b><br>Cloudflare, Inc. (service Cloudflare Pages)<br>101 Townsend Street, San Francisco, CA 94107, États-Unis<br>Téléphone : +1 888 993 5273<br><a href="https://www.cloudflare.com" rel="noopener">www.cloudflare.com</a></p></div>
+
+<div class="card"><h2>Données personnelles</h2>
+<p>La <a href="confidentialite.html">politique de confidentialité</a> indique le responsable du traitement, les données utilisées et vos droits.</p></div>
+
+<div class="card"><h2>Fiabilité des informations</h2>
+<p>Les applications sont fournies en l’état, pour un usage personnel. Malgré le soin apporté, des erreurs ou des interruptions restent possibles.</p>
+<ul>
+<li><b>Coûts et tarifs :</b> les montants calculés sont indicatifs. Seuls votre contrat et vos factures font foi.</li>
+<li><b>Bornes de recharge :</b> les emplacements, puissances, prix et disponibilités viennent de sources extérieures. Vérifiez-les auprès de l’opérateur avant de compter sur une borne.</li>
+<li><b>Sauvegarde :</b> vos données sont enregistrées sur votre appareil. Exportez-les régulièrement.</li>
+</ul></div>
+
+<div class="card" id="sources"><h2>Sources et licences</h2>
+<ul>
+<li>Bornes en France : base nationale des IRVE, <a href="https://transport.data.gouv.fr" rel="noopener">transport.data.gouv.fr</a>, Licence Ouverte.</li>
+<li>Bornes et villes du reste de l’Europe : © les contributeurs d’<a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap</a>, licence ODbL.</li>
+<li>Fond de carte : <a href="https://openfreemap.org" rel="noopener">OpenFreeMap</a>, © OpenMapTiles, © les contributeurs d’OpenStreetMap.</li>
+<li>Recherche d’adresses en France : Géoplateforme de l’IGN.</li>
+<li>Tarifs réglementés de l’électricité : Commission de régulation de l’énergie (CRE), data.gouv.fr.</li>
+<li>Affichage de la carte : logiciels libres Leaflet et MapLibre.</li>
+</ul></div>
+
+<div class="card"><h2>Marques et contenus</h2>
+<p>Les noms des opérateurs, fournisseurs d’électricité et marques cités appartiennent à leurs propriétaires. Ils servent seulement à les identifier : VinZ Apps n’a aucun lien avec eux.</p>
+<p>Les textes, logos et illustrations propres à VinZ Neuron ne peuvent pas être repris sans son accord.</p></div>
+</main>
+</body></html>

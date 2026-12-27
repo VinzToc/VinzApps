@@ -26,6 +26,7 @@ Ajouter une fiche dans `apps.json` : `id, nom, desc, url, icon, emoji, couleur` 
 |---|---|
 | `index.html` | page d'accueil du portail |
 | `confidentialite.html` | politique de confidentialité propre à VinZ Apps |
+| `mentions-legales.html` | mentions légales du portail et des applications |
 | `apps.json` | catalogue (partagé avec MesAppsEPS Prof) |
 | `version.js` | numéro de version (seul endroit à modifier) |
 | `sw.js`, `manifest.webmanifest` | installation et hors ligne (caches préfixés `vinz-apps-`, distincts de ceux de MesAppsEPS Prof) |
